@@ -1,0 +1,19 @@
+# C# / .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+# Java / Maven / JavaFX
+target/
+.classpath
+.project
+.settings/
+
+# IDE / OS
+.vs/
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
